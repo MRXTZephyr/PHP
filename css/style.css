@@ -1,0 +1,415 @@
+﻿/* ===================== */
+/* MODERN BASE UPGRADE   */
+/* ===================== */
+
+body {
+    background: linear-gradient(rgba(255,255,255,0.92), rgba(255,255,255,0.92)),
+                url("../img/gory.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 10px;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    opacity: 0.8;
+}
+
+/* Контейнер если используется */
+.container, .content, #content {
+    width: 1200px;
+    max-width: 95%;
+    margin: 0 auto;
+}
+
+/* Улучшаем отступы */
+p {
+    margin-bottom: 15px;
+}
+
+/* Картинки адаптивные */
+img {
+    height: auto;
+}
+
+/* Лёгкая тень для основных блоков */
+.block, .news, .box {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+
+.header {
+    background: #0d1b2a;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 8px 8px 0 0;
+}
+
+.header h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.nav {
+    background: #142c44;
+    border-radius: 0 0 8px 8px;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    margin: 0;
+}
+
+.nav ul li {
+    margin: 5px 15px;
+}
+
+.nav ul li a {
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.nav ul li a:hover {
+    color: #00b4d8;
+}
+
+.main-image {
+    float: right;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    margin: 10px 0 10px 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.main {
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.mains {
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    margin-top: 40px;
+    margin-bottom: 40px;
+    flex: 1;
+}
+
+.message ul {
+    list-style: none;
+}
+
+.message ul li {
+    margin-bottom: 12px;
+}
+
+
+.footer {
+    background: #0d1b2a;
+    color: white;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.main-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* ===== Улучшенная типографика ===== */
+
+.main p {
+    text-align: justify;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #444;
+}
+
+.main h3 {
+    text-align: center;
+    margin: 40px 0 20px 0;
+    font-size: 20px;
+    color: #0d1b2a;
+}
+
+.main ul {
+    margin-top: 15px;
+    padding-left: 25px;
+}
+
+.main ul li {
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+
+/* ===== Объявления современный вид ===== */
+
+.message h2 {
+    color: #0d1b2a;
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e6f2ff;
+}
+
+.message ul li {
+    background: #f8f9fb;
+    padding: 12px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.message ul li:hover {
+    background: #e6f2ff;
+    transform: translateX(5px);
+}
+
+.message ul li a {
+    color: #0d1b2a;
+    font-weight: 500;
+}
+
+/* ===== Новости современный вид ===== */
+
+.news-list {
+    margin-top: 30px;
+}
+
+.news-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    transition: 0.3s;
+    border-left: 4px solid #00b4d8;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.news-date {
+    display: inline-block;
+    background: #e6f2ff;
+    color: #0d1b2a;
+    font-size: 13px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.news-content {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* ===== Новая пагинация ===== */
+
+.pagination {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.pagination-link {
+    display: inline-block;
+    padding: 8px 14px;
+    margin: 0 5px;
+    background: #142c44;
+    color: white;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.pagination-link:hover {
+    background: #00b4d8;
+}
+
+.pagination-current {
+    display: inline-block;
+    padding: 8px 14px;
+    margin: 0 5px;
+    background: #0d1b2a;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 28px;
+    margin: 40px 0 30px 0;
+    color: #0d1b2a;
+    font-weight: 600;
+}
+
+
+.read-more {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #00b4d8;
+    font-weight: 500;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+.message-title {
+    text-align: center;
+}
+
+/* Контейнер */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+/* Двухколоночная сетка */
+.layout {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* Правая часть */
+.message {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    background: #f9fbff;
+    border-left: 4px solid #00b4d8;
+    padding: 25px;
+}
+
+.message p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.message ol,
+.message ul {
+    padding-left: 20px;
+}
+
+/* Адаптивность */
+@media (max-width: 900px) {
+    .layout {
+        flex-direction: column;
+    }
+}
+
+.main-title {
+    font-size: 28px;
+    line-height: 1.4;
+    color: #0a1f44;
+    margin-bottom: 20px;
+}
+
+.message h2 {
+    margin-top: 0;
+    font-size: 20px;
+    color: #0a1f44;
+}
+
+.message ul {
+    padding-left: 15px;
+}
+
+.message li {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.message a {
+    color: #1c4ed8;
+    transition: 0.3s;
+}
+
+.message a:hover {
+    color: #0a1f44;
+}
+
+/* ===== Academy Page ===== */
+
+.academy-profile {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.academy-photo img {
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.academy-info h2 {
+    font-size: 26px;
+    color: #0d1b2a;
+    margin-bottom: 15px;
+}
+
+.academy-position {
+    font-size: 17px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.main p {
+    margin-bottom: 18px;
+}
+
+@media (max-width: 768px) {
+    .academy-profile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .academy-photo img {
+        width: 200px;
+    }
+}
